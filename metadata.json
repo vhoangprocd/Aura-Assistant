@@ -1,0 +1,5 @@
+{
+  "name": "Live Voice Assistant",
+  "description": "A virtual assistant that you can chat with live using your voice.",
+  "requestFramePermissions": ["microphone"]
+}
